@@ -24,10 +24,9 @@ ex)구글 환율계산기
   - **디렉토리 구조**: 기능 단위로 디렉토리를 나눕니다.
     ```
     lib/
-      ├── models/
-      ├── screens/
-      ├── widgets/
-      ├── services/
+      ├── data/
+      ├── domain/
+      ├── presentation/
       └── utils/
     ```
 
